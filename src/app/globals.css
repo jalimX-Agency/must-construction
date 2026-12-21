@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Couleurs relevées sur le logo. gold : logo et aplats (contraste trop faible pour du texte sur ivory) ; gold-deep : texte. */
+@theme {
+  --color-gold: #b49057;
+  --color-gold-deep: #7d5f30;
+  --color-ivory: #f6f5f1;
+  --color-ink: #1f1c18;
+}
+
+body {
+  background: var(--color-ivory);
+  color: var(--color-ink);
+}

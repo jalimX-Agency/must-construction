@@ -14,14 +14,57 @@
     "quote": "Demander un devis",
     "budget": "Budget et délais",
     "whatsapp": "WhatsApp",
-    "quick": "Contact rapide"
+    "quick": "Contact rapide",
+    "work": "Réalisations"
   },
   "hero": {
     "title": "Vous avez le terrain. Nous contrôlons chaque étape du chantier.",
     "text": "Must Construction vous accompagne pour construire une villa, un immeuble ou un riad au Maroc. Vous recevez les photos et le rapport de chaque visite, où que vous viviez.",
     "link": "Voir les neuf étapes",
-    "alt": "Villa blanche à arcades, d'abord dessinée puis construite",
-    "note": "Image d'illustration"
+    "alt": "Villa blanche à arcades, d'abord dessinée puis construite"
+  },
+  "work": {
+    "title": "Villa ELK, construite par Must Construction",
+    "text": "Une villa à Marrakech, construite entièrement par Must Construction, du gros œuvre aux finitions : piscine, hammam, salon, cuisine et terrasse.",
+    "photos": [
+      {
+        "image": "elk-piscine",
+        "name": "Piscine",
+        "alt": "Piscine couverte de la Villa ELK, bordée d'un salon extérieur"
+      },
+      {
+        "image": "elk-salon",
+        "name": "Salon",
+        "alt": "Salon de la Villa ELK avec cheminée et canapé arrondi"
+      },
+      {
+        "image": "elk-hammam",
+        "name": "Hammam",
+        "alt": "Hammam en pierre beige de la Villa ELK"
+      },
+      {
+        "image": "elk-cuisine",
+        "name": "Cuisine",
+        "alt": "Cuisine équipée de la Villa ELK"
+      },
+      {
+        "image": "elk-entree",
+        "name": "Entrée",
+        "alt": "Entrée de la Villa ELK avec escalier et olivier"
+      },
+      {
+        "image": "elk-terrasse",
+        "name": "Terrasse",
+        "alt": "Terrasse sur le toit de la Villa ELK"
+      },
+      {
+        "image": "elk-facade",
+        "name": "Façade",
+        "alt": "Façade de la Villa ELK côté rue"
+      }
+    ],
+    "next": "D'autres réalisations arrivent bientôt.",
+    "nextText": "Les photos des prochains projets d'Amine seront ajoutées ici."
   },
   "budget": {
     "title": "Vos trois premières questions",
@@ -189,23 +232,5 @@
     "pending": "Téléphone, WhatsApp et email : à fournir",
     "zone": "Projets de construction au Maroc",
     "legal": "Mentions légales et confidentialité : à rédiger"
-  },
-  "v2": {
-    "title": "Votre maison au Maroc, contrôlée étape par étape.",
-    "text": "Vous avez le terrain. Nous suivons le chantier sur place et vous montrons tout, où que vous viviez.",
-    "caption": "Vous voyez ce que nous voyons.",
-    "captionText": "Photos, rapport de visite et avancement, à chaque étape du chantier.",
-    "photoAlt": "Cour blanche d'un riad avec sa porte en bois et son bassin",
-    "stageAlts": [
-      "Lecture d'un plan à la loupe",
-      "Pelle mécanique sur un terrain",
-      "Ferraillage des fondations",
-      "Poteaux en cours de coffrage",
-      "Murs en parpaings montés sur deux niveaux",
-      "Pose d'une membrane d'étanchéité",
-      "Boîtiers électriques encastrés dans un mur",
-      "Ouvrier qui lisse un enduit",
-      "Remise d'une clé"
-    ]
   }
 }

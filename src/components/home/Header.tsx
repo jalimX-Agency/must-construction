@@ -4,7 +4,7 @@ import { MobileMenu } from "./MobileMenu";
 
 export function Header() {
   const t = useTranslations("nav");
-  const links = [["#budget", t("budget")], ["#etapes", t("stages")], ["#services", t("services")], ["#espace-client", t("client")]];
+  const links = [["#realisations", t("work")], ["#budget", t("budget")], ["#etapes", t("stages")], ["#services", t("services")], ["#espace-client", t("client")]];
   return (
     <header className="wrap relative z-20 flex items-center justify-between gap-6 py-5">
       <a href="#contenu" className="sr-only focus:not-sr-only focus:absolute focus:bg-ink focus:p-3 focus:text-ivory">{t("skip")}</a>

@@ -1,7 +1,211 @@
 {
   "meta": {
     "title": "Must Construction",
-    "description": "Accompagnement de projets de construction au Maroc : villas, immeubles et riads."
+    "description": "Accompagnement de projets de construction au Maroc : villas, immeubles et riads. Conseil, préparation et suivi de chantier, avec photos et rapports de visite."
   },
-  "soon": { "text": "Site en préparation" }
+  "nav": {
+    "skip": "Aller au contenu",
+    "home": "Must Construction, accueil",
+    "label": "Navigation principale",
+    "menu": "Menu",
+    "stages": "Le chantier",
+    "services": "Services",
+    "client": "Espace client",
+    "quote": "Demander un devis",
+    "budget": "Budget et délais",
+    "whatsapp": "WhatsApp",
+    "quick": "Contact rapide"
+  },
+  "hero": {
+    "title": "Vous avez le terrain. Nous contrôlons chaque étape du chantier.",
+    "text": "Must Construction vous accompagne pour construire une villa, un immeuble ou un riad au Maroc. Vous recevez les photos et le rapport de chaque visite, où que vous viviez.",
+    "link": "Voir les neuf étapes",
+    "alt": "Villa blanche à arcades, d'abord dessinée puis construite",
+    "note": "Image d'illustration"
+  },
+  "budget": {
+    "title": "Vos trois premières questions",
+    "pending": "À fournir par Amine :",
+    "items": [
+      {
+        "q": "Combien va coûter mon projet ?",
+        "a": "Vous choisissez vos options lot par lot. Vous recevez d'abord une fourchette, puis un devis détaillé, avant l'ouverture du chantier.",
+        "p": "la fourchette de prix au m²"
+      },
+      {
+        "q": "Combien de temps dure le chantier ?",
+        "a": "Tout dépend de la surface et des autorisations. Le planning est fixé étape par étape, et votre espace client montre l'avancement réel.",
+        "p": "la durée habituelle d'une villa"
+      },
+      {
+        "q": "Quand est-ce que je paie ?",
+        "a": "Chaque paiement correspond à une étape terminée, contrôlée et photographiée.",
+        "p": "la confirmation de cette règle et l'échéancier"
+      }
+    ]
+  },
+  "stages": {
+    "title": "Neuf étapes, du premier trait à la remise des clés",
+    "figure": "Dessin d'une villa qui se construit étape par étape",
+    "items": [
+      {
+        "name": "Études et autorisations",
+        "text": "Les plans sont arrêtés et le dossier d'autorisation est complet avant le premier coup de pelle."
+      },
+      {
+        "name": "Terrassement",
+        "text": "Le terrain est préparé et les fouilles sont ouvertes aux dimensions du plan."
+      },
+      {
+        "name": "Fondations",
+        "text": "Semelles et dallage : la partie que l'on ne verra plus, donc celle que l'on photographie avant de la recouvrir."
+      },
+      {
+        "name": "Structure",
+        "text": "Poteaux, poutres et dalles montent niveau par niveau."
+      },
+      {
+        "name": "Maçonnerie",
+        "text": "Les murs ferment les volumes. Portes et fenêtres prennent leur place exacte."
+      },
+      {
+        "name": "Étanchéité",
+        "text": "Toitures et terrasses sont protégées avant de commencer les finitions."
+      },
+      {
+        "name": "Réseaux",
+        "text": "Eau, électricité et climatisation passent dans les murs avant l'enduit."
+      },
+      {
+        "name": "Finitions",
+        "text": "Enduits, sols, menuiseries et peinture, selon les choix que vous avez validés."
+      },
+      {
+        "name": "Réception",
+        "text": "Visite finale avec vous, liste des derniers points, puis remise des clés."
+      }
+    ]
+  },
+  "services": {
+    "title": "Ce que nous faisons pour vous",
+    "items": [
+      {
+        "name": "Conseil",
+        "text": "Nous étudions votre terrain, votre programme et votre budget, et nous vous disons ce qui est réaliste avant que vous n'engagiez des frais.",
+        "image": "plan-lecture",
+        "alt": "Lecture d'un plan à la loupe"
+      },
+      {
+        "name": "Préparation",
+        "text": "Choix techniques lot par lot, estimation, devis détaillé : tout est posé par écrit avant l'ouverture du chantier.",
+        "image": "plan-chantier",
+        "alt": "Un plan tenu contre un mur du chantier"
+      },
+      {
+        "name": "Suivi de chantier",
+        "text": "Nous visitons le chantier, contrôlons les travaux et vous envoyons un compte rendu clair, avec les points à corriger.",
+        "image": "controle-chantier",
+        "alt": "Contrôle d'une baie vitrée"
+      }
+    ],
+    "types": "Villas, immeubles, riads et rénovations, pour les résidents, les Marocains du monde et les étrangers.",
+    "note": "Photos d'illustration, à remplacer par celles de vos chantiers."
+  },
+  "client": {
+    "title": "Votre chantier dans votre téléphone",
+    "text": "Dès la signature du contrat, vous recevez un lien personnel et sécurisé. Pas de compte à créer, pas de mot de passe à retenir.",
+    "points": [
+      "L'avancement réel, étape par étape",
+      "Les photos classées par date",
+      "Les rapports de visite en PDF",
+      "Vos plans et vos autorisations"
+    ],
+    "demo": {
+      "tag": "Exemple",
+      "project": "Villa à Marrakech",
+      "progressLabel": "Avancement global",
+      "progress": "52 %",
+      "stage": "En cours : maçonnerie",
+      "updated": "Mis à jour le 12 mars",
+      "next": "Prochaine visite le 19 mars",
+      "photos": "Suivi visuel",
+      "dates": [
+        "15 janvier",
+        "20 février",
+        "12 mars"
+      ],
+      "report": "Rapport de visite du 12 mars",
+      "rows": [
+        {
+          "k": "Travaux faits",
+          "v": "Murs des deux niveaux montés"
+        },
+        {
+          "k": "À corriger",
+          "v": "Hauteur d'une fenêtre côté jardin"
+        },
+        {
+          "k": "Ensuite",
+          "v": "Préparation de l'étanchéité"
+        }
+      ],
+      "photoAlts": [
+        "Ferraillage des fondations",
+        "Poteaux en cours de coffrage",
+        "Murs montés sur deux niveaux"
+      ]
+    }
+  },
+  "founder": {
+    "title": "Le mot d'Amine",
+    "quote": "Quand on construit loin de chez soi, il faut quelqu'un sur place qui regarde, qui vérifie et qui dit les choses.",
+    "status": "Proposition de texte, à valider par Amine",
+    "photo": "Photo d'Amine à fournir"
+  },
+  "check": {
+    "title": "Votre projet est-il prêt ?",
+    "text": "Deux questions suffisent pour savoir par où commencer.",
+    "q1": "Avez-vous déjà le terrain ou le bien ?",
+    "q2": "Avez-vous déjà consulté un architecte ?",
+    "yes": "Oui",
+    "no": "Pas encore",
+    "noLand": {
+      "title": "Revenez vers nous une fois le terrain acquis",
+      "text": "Nous accompagnons uniquement les projets sur un terrain ou un bien déjà acquis. Nous serons heureux d'étudier le vôtre à ce moment-là."
+    },
+    "architect": {
+      "title": "Vous pouvez demander votre devis",
+      "text": "Préparez les plans de l'architecte en PDF : ils nous donnent les surfaces et les détails du projet."
+    },
+    "noArchitect": {
+      "title": "Décrivez-nous votre programme",
+      "text": "Indiquez les surfaces souhaitées, même approximatives. Nous vous proposerons des architectes avant de préparer le devis."
+    },
+    "cta": "Remplir la demande de devis",
+    "soon": "Maquette : le formulaire est le prochain écran à dessiner."
+  },
+  "footer": {
+    "contact": "Contact",
+    "pending": "Téléphone, WhatsApp et email : à fournir",
+    "zone": "Projets de construction au Maroc",
+    "legal": "Mentions légales et confidentialité : à rédiger"
+  },
+  "v2": {
+    "title": "Votre maison au Maroc, contrôlée étape par étape.",
+    "text": "Vous avez le terrain. Nous suivons le chantier sur place et vous montrons tout, où que vous viviez.",
+    "caption": "Vous voyez ce que nous voyons.",
+    "captionText": "Photos, rapport de visite et avancement, à chaque étape du chantier.",
+    "photoAlt": "Cour blanche d'un riad avec sa porte en bois et son bassin",
+    "stageAlts": [
+      "Lecture d'un plan à la loupe",
+      "Pelle mécanique sur un terrain",
+      "Ferraillage des fondations",
+      "Poteaux en cours de coffrage",
+      "Murs en parpaings montés sur deux niveaux",
+      "Pose d'une membrane d'étanchéité",
+      "Boîtiers électriques encastrés dans un mur",
+      "Ouvrier qui lisse un enduit",
+      "Remise d'une clé"
+    ]
+  }
 }

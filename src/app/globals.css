@@ -1,14 +1,43 @@
 @import "tailwindcss";
 
-/* Couleurs relevées sur le logo. gold : logo et aplats (contraste trop faible pour du texte sur ivory) ; gold-deep : texte. */
+/* Couleurs relevées sur le logo. gold : aplats et logo (trop clair pour du texte sur ivory) ; gold-deep : texte. */
 @theme {
   --color-gold: #b49057;
   --color-gold-deep: #7d5f30;
   --color-ivory: #f6f5f1;
+  --color-sand: #e3d9c7;
   --color-ink: #1f1c18;
+  --color-stone: #665e53;
+  --font-display: var(--font-jost), "Century Gothic", sans-serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --ease-build: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-body {
-  background: var(--color-ivory);
-  color: var(--color-ink);
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+  body { background: var(--color-ivory); color: var(--color-ink); }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; text-wrap: balance; }
+  :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+  ::selection { background: var(--color-ink); color: var(--color-ivory); }
+}
+
+@utility wrap { width: 100%; max-width: 88rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 4rem); }
+@utility title { font-size: clamp(2.25rem, 4.6vw, 4.25rem); line-height: 1.04; letter-spacing: -0.025em; }
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding-inline: 1.75rem;
+  background: var(--color-ink); color: var(--color-ivory); font-weight: 600; transition: background-color 0.2s, color 0.2s;
+  &:hover { background: #000; }
+}
+
+/* Hero : --cut est écrit par HeroReveal ; sans JavaScript, moitié dessin, moitié photo */
+.hero-photo { clip-path: inset(calc(var(--cut, 0.45) * 100%) 0 0 0); }
+.hero-line { top: calc(var(--cut, 0.45) * 100%); opacity: min(1, calc(var(--cut, 0.45) * 25)); }
+
+/* Villa : chaque élément se pose quand son étape est atteinte */
+.part { transition: opacity 0.5s, transform 0.7s var(--ease-build); }
+.part[data-on="false"] { opacity: 0; transform: translateY(-14px); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation: none !important; transition: none !important; }
 }

@@ -1,15 +1,19 @@
 import type { Metadata, Viewport } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import localFont from "next/font/local";
 import { notFound } from "next/navigation";
 import { dirOf, routing } from "@/i18n/routing";
 import "../globals.css";
+
+const jost = localFont({ src: "../../fonts/jost.woff2", weight: "400 700", variable: "--font-jost" });
+const instrument = localFont({ src: "../../fonts/instrument-sans.woff2", weight: "400 700", variable: "--font-instrument" });
 
 type Props = { children: React.ReactNode; params: Promise<{ locale: string }> };
 
 export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
 
-export const viewport: Viewport = { themeColor: "#f6f5f1" };
+export const viewport: Viewport = { themeColor: "#b49057" };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -36,7 +40,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   return (
-    <html lang={locale} dir={dirOf(locale)}>
+    <html lang={locale} dir={dirOf(locale)} className={`${jost.variable} ${instrument.variable}`}>
       <body>{children}</body>
     </html>
   );

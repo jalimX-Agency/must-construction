@@ -9,7 +9,7 @@ export function Header() {
     <header className="wrap relative z-20 flex items-center justify-between gap-6 py-5">
       <a href="#contenu" className="sr-only focus:not-sr-only focus:absolute focus:bg-ink focus:p-3 focus:text-ivory">{t("skip")}</a>
       <a href="#" aria-label={t("home")}><Logo variant="horizontal" className="h-11 w-auto lg:h-14" /></a>
-      <nav aria-label={t("label")} className="hidden items-center gap-9 font-medium lg:flex">
+      <nav aria-label={t("label")} className="hidden items-center gap-5 whitespace-nowrap font-medium lg:flex xl:gap-9">
         {links.map(([href, text]) => <a key={href} href={href} className="py-3 underline-offset-8 hover:underline">{text}</a>)}
         <a href="#devis" className="btn">{t("quote")}</a>
       </nav>

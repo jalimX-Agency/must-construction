@@ -5,7 +5,6 @@ Photos de [Pexels](https://www.pexels.com/license/) (usage commercial et modific
 
 | Fichier (`public/images`) | Photo Pexels |
 | --- | --- |
-| `villa-*`, `villa-dessin-*` | 18887138 (ciel, arbre et paraboles retirés ; dessin tiré de la photo) |
 | `chantier-fondations` | 37733176 |
 | `chantier-structure` | 33044594 |
 | `chantier-maconnerie` | 38303756 |
@@ -25,4 +24,5 @@ Photos fournies par le client (dossier `clients/villa elk/media/images/dropbox-h
 | `elk-cuisine` | cuisine/HART0972-110 |
 | `elk-entree` | exterieur/HART1002-131 |
 | `elk-terrasse` | terrace/HART0912-62 (1248 px seulement) |
-| `elk-facade` | exterieur/HART1004-133 (1248 px seulement : trop petite pour le grand visuel du haut) |
+| `elk-facade` | exterieur/HART1004-133 (1248 px seulement) |
+| `villa-elk-*`, `villa-elk-dessin-*` (hero dessin → photo) | exterieur/HART1004-133, retouchée par IA (fournie le 24/12/2026) : façade redressée, élargie, fond détouré ; dessin à l'encre généré sur la même image, papier rendu transparent. Les deux calques sont alignés au pixel, 2000×844 |

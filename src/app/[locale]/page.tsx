@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ClientDemo } from "@/components/home/ClientDemo";
 import { Hero } from "@/components/home/Hero";
 import { Header } from "@/components/home/Header";
+import { Intro } from "@/components/home/Intro";
 import { ProjectCheck } from "@/components/home/ProjectCheck";
 import { Stages } from "@/components/home/Stages";
 import { Logo } from "@/components/Logo";
@@ -21,6 +22,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   return (
     <>
+      <Intro />
       <div className="-mb-px bg-gold pb-px">
         <Header />
       </div>
@@ -28,8 +30,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       <main id="contenu">
         <Hero alt={t("hero.alt")}>
           <div className="grid items-end gap-x-16 gap-y-6 lg:grid-cols-[1.75fr_1fr]">
-            <h1 className="text-[clamp(2.6rem,5.3vw,5.75rem)] leading-none tracking-[-0.035em]">{t("hero.title")}</h1>
-            <div>
+            <h1 className="hero-halo text-[clamp(2.6rem,5.3vw,5.75rem)] leading-none tracking-[-0.035em]">{t("hero.title")}</h1>
+            <div className="hero-halo">
               <p className="max-w-[44ch] text-lg leading-relaxed">{t("hero.text")}</p>
               <div className="mt-5 flex flex-wrap items-center gap-x-7 gap-y-2">
                 <a href="#devis" className="btn">{t("nav.quote")}</a>

@@ -31,6 +31,9 @@
 
 /* Hero : --cut est écrit par HeroReveal ; sans JavaScript, moitié dessin, moitié photo */
 .hero-photo { clip-path: inset(calc(var(--cut, 0.45) * 100%) 0 0 0); }
+/* Halo or derrière le texte du hero quand il passe devant le dessin */
+.hero-halo { position: relative; isolation: isolate; }
+.hero-halo::before { content: ""; position: absolute; inset: -2rem -2.5rem; z-index: -1; background: radial-gradient(closest-side, var(--color-gold) 62%, color-mix(in oklab, var(--color-gold) 0%, transparent)); }
 .hero-line { top: calc(var(--cut, 0.45) * 100%); opacity: min(1, calc(var(--cut, 0.45) * 25)); }
 
 /* Villa : chaque élément se pose quand son étape est atteinte */

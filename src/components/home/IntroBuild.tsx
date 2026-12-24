@@ -46,7 +46,7 @@ export function IntroBuild({ open }: { open: boolean }) {
     const el = box.current;
     if (!open || !el || !bg.current) return;
     // Le logo rejoint celui de l'en-tête (même taille, même place), le fond ivoire s'efface derrière lui.
-    const logoEl = document.querySelector<SVGSVGElement>("header a[href='#'] svg");
+    const logoEl = document.querySelector<SVGSVGElement>("header [data-logo] svg");
     const target = logoEl?.getBoundingClientRect();
     const from = el.getBoundingClientRect();
     if (logoEl) logoEl.style.visibility = "hidden"; // un seul logo pendant le trajet

@@ -3,11 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { IntroBuild } from "./IntroBuild";
 
-// Intro « du plan au bâti » : jouée une fois par session, au chargement, puis la page reste telle quelle.
-// ?intro rejoue l'intro, ?intro=0 la saute. Jamais avec « réduire les animations ».
+// Intro « du plan au bâti » : jouée à chaque ouverture ou actualisation du site, mais pas quand on revient
+// à l'accueil depuis une autre page du site (navigation interne). ?intro=0 la saute.
+// Jamais avec « réduire les animations ».
 const OPEN_AT = 1750;
 const DURATION = 2600;
-const SEEN = "must-intro-vue";
+let played = false; // mémoire du chargement en cours : remise à zéro à chaque actualisation
 
 export function Intro() {
   const [on, setOn] = useState(false);
@@ -17,8 +18,8 @@ export function Intro() {
   useEffect(() => {
     const q = new URLSearchParams(window.location.search).get("intro");
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || q === "0") return;
-    if (q === null && sessionStorage.getItem(SEEN)) return;
-    sessionStorage.setItem(SEEN, "1");
+    if (played) return;
+    played = true;
     window.scrollTo(0, 0);
     document.documentElement.style.overflow = "hidden";
     setOn(true);

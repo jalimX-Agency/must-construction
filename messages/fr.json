@@ -15,13 +15,46 @@
     "budget": "Budget et délais",
     "whatsapp": "WhatsApp",
     "quick": "Contact rapide",
-    "work": "Réalisations"
+    "work": "Réalisations",
+    "methode": "La méthode",
+    "about": "À propos",
+    "questions": "Questions",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "homeLink": "Accueil",
+    "crumb": "Fil d'Ariane",
+    "close": "Fermer"
   },
   "hero": {
     "title": "Vous avez le terrain. Nous contrôlons chaque étape du chantier.",
     "text": "Must Construction vous accompagne pour construire une villa, un immeuble ou un riad au Maroc. Vous recevez les photos et le rapport de chaque visite, où que vous viviez.",
     "link": "Voir les neuf étapes",
     "alt": "Façade de la Villa ELK, d'abord dessinée puis construite"
+  },
+  "promises": {
+    "label": "Nos engagements",
+    "items": [
+      {
+        "name": "Tout par écrit",
+        "text": "Un devis détaillé lot par lot, signé avant l'ouverture du chantier.",
+        "href": "/methode"
+      },
+      {
+        "name": "Payé étape par étape",
+        "text": "Chaque paiement correspond à une étape terminée, contrôlée et photographiée.",
+        "href": "/methode"
+      },
+      {
+        "name": "Contrôlé sur place",
+        "text": "Nous visitons le chantier et vous envoyons un rapport avec les points à corriger.",
+        "href": "/services#suivi"
+      },
+      {
+        "name": "Suivi à distance",
+        "text": "L'avancement, les photos et les rapports dans votre téléphone, où que vous viviez.",
+        "href": "/espace-client"
+      }
+    ]
   },
   "work": {
     "title": "Villa ELK, construite par Must Construction",
@@ -225,12 +258,663 @@
       "text": "Indiquez les surfaces souhaitées, même approximatives. Nous vous proposerons des architectes avant de préparer le devis."
     },
     "cta": "Remplir la demande de devis",
-    "soon": "Maquette : le formulaire est le prochain écran à dessiner."
+    "soon": "Maquette : le formulaire est le prochain écran à dessiner.",
+    "nextTitle": "Après votre demande",
+    "next": [
+      "Vous nous envoyez les plans, ou votre programme si vous n'avez pas encore d'architecte.",
+      "Nous étudions le projet et nous vous rappelons (délai à confirmer par Amine).",
+      "Après la visite du terrain : une fourchette de prix, puis le devis détaillé lot par lot."
+    ],
+    "direct": "Vous préférez en parler directement ?"
   },
   "footer": {
+    "about": "Must Construction accompagne votre projet de construction au Maroc, du terrain à la remise des clés.",
+    "nav": "Le site",
+    "navLabel": "Liens du pied de page",
     "contact": "Contact",
     "pending": "Téléphone, WhatsApp et email : à fournir",
     "zone": "Projets de construction au Maroc",
     "legal": "Mentions légales et confidentialité : à rédiger"
+  },
+  "home": {
+    "workCta": "Voir la Villa ELK en détail",
+    "servicesCta": "Le détail de nos services",
+    "stagesTitle": "Neuf étapes, chacune contrôlée",
+    "stagesText": "Du premier trait à la remise des clés, aucune étape ne commence avant que la précédente soit terminée, contrôlée et photographiée.",
+    "stagesCta": "Voir la méthode complète",
+    "clientCta": "Découvrir l'espace client",
+    "founderCta": "Qui est Amine ?"
+  },
+  "cta": {
+    "title": "Votre projet est-il prêt ?",
+    "text": "Quelques questions suffisent pour savoir par où commencer. Nous vous répondons avec une première analyse.",
+    "primary": "Demander un devis",
+    "secondary": "Nous contacter"
+  },
+  "pages": {
+    "realisations": {
+      "meta": {
+        "title": "Réalisations",
+        "description": "Les bâtiments construits par Must Construction au Maroc, présentés avec l'accord de leurs propriétaires."
+      },
+      "title": "Nos réalisations",
+      "text": "Chaque projet présenté ici a été construit par Must Construction et figure avec l'accord écrit de son propriétaire.",
+      "elk": {
+        "name": "Villa ELK",
+        "place": "Marrakech",
+        "type": "Villa, construction complète",
+        "cta": "Voir le projet"
+      },
+      "upcoming": "Prochaines réalisations",
+      "upcomingText": "Amine nous transmet les photos des autres bâtiments construits par Must Construction. Ils seront ajoutés ici, projet par projet."
+    },
+    "elk": {
+      "meta": {
+        "title": "Villa ELK, Marrakech",
+        "description": "La Villa ELK à Marrakech, construite entièrement par Must Construction : piscine couverte, hammam, salle de sport et finitions en marbre."
+      },
+      "crumb": "Réalisations",
+      "title": "Villa ELK",
+      "text": "Une villa familiale à Marrakech, construite entièrement par Must Construction, du gros œuvre aux finitions.",
+      "facts": [
+        {
+          "k": "Lieu",
+          "v": "Marrakech"
+        },
+        {
+          "k": "Type",
+          "v": "Villa individuelle sur deux niveaux"
+        },
+        {
+          "k": "Mission",
+          "v": "Construction complète, du gros œuvre aux finitions"
+        },
+        {
+          "k": "Espaces",
+          "v": "Piscine couverte, hammam, salle de sport, salle de cinéma, terrasse sur le toit"
+        }
+      ],
+      "factsPending": "Surface, durée du chantier et année de livraison : à fournir par Amine",
+      "workTitle": "Ce que Must Construction a réalisé",
+      "work": [
+        {
+          "name": "Gros œuvre",
+          "text": "Fondations, structure et maçonnerie sur deux niveaux, jusqu'à la toiture-terrasse aménagée."
+        },
+        {
+          "name": "Lots techniques",
+          "text": "Plomberie, électricité, climatisation et étanchéité, posées et contrôlées avant la fermeture des murs."
+        },
+        {
+          "name": "Finitions",
+          "text": "Sols en marbre, menuiseries bois, plafonds lumineux, salles de bain et cuisine équipée."
+        },
+        {
+          "name": "Extérieurs",
+          "text": "Piscine couverte sous pergola, hammam, terrasse et entrée paysagère."
+        }
+      ],
+      "workStatus": "Proposition de texte, à valider par Amine",
+      "galleryTitle": "La villa livrée",
+      "groups": [
+        {
+          "name": "Extérieurs",
+          "photos": [
+            {
+              "image": "elk-facade",
+              "alt": "Façade de la Villa ELK sur la rue"
+            },
+            {
+              "image": "elk-piscine",
+              "alt": "Piscine couverte de la Villa ELK, bordée d'un salon extérieur"
+            },
+            {
+              "image": "elk-piscine-2",
+              "alt": "Bassin de la piscine sous la pergola"
+            },
+            {
+              "image": "elk-entree",
+              "alt": "Entrée de la villa avec son jardin et son auvent"
+            },
+            {
+              "image": "elk-terrasse",
+              "alt": "Terrasse aménagée sur le toit"
+            }
+          ]
+        },
+        {
+          "name": "Pièces de vie",
+          "photos": [
+            {
+              "image": "elk-salon",
+              "alt": "Salon de la Villa ELK"
+            },
+            {
+              "image": "elk-cuisine",
+              "alt": "Cuisine équipée de la Villa ELK"
+            },
+            {
+              "image": "elk-couloir",
+              "alt": "Hall en marbre avec l'escalier et les portes en bois"
+            },
+            {
+              "image": "elk-sport",
+              "alt": "Salle de sport équipée"
+            }
+          ]
+        },
+        {
+          "name": "Chambres et bien-être",
+          "photos": [
+            {
+              "image": "elk-chambre-master",
+              "alt": "Chambre principale avec plafond lumineux"
+            },
+            {
+              "image": "elk-chambre",
+              "alt": "Chambre d'amis lumineuse"
+            },
+            {
+              "image": "elk-bureau",
+              "alt": "Bureau attenant à la chambre principale"
+            },
+            {
+              "image": "elk-hammam",
+              "alt": "Hammam de la Villa ELK"
+            },
+            {
+              "image": "elk-salle-de-bain",
+              "alt": "Salle de bain en marbre avec vasques dorées"
+            }
+          ]
+        }
+      ],
+      "next": "D'autres réalisations arrivent bientôt.",
+      "back": "Toutes les réalisations"
+    },
+    "services": {
+      "meta": {
+        "title": "Services",
+        "description": "Conseil, préparation et suivi de chantier pour votre villa, immeuble, riad ou rénovation au Maroc."
+      },
+      "title": "Nos services",
+      "text": "Trois métiers, un seul interlocuteur : un avis franc avant d'engager des frais, tout préparé par écrit, puis le chantier contrôlé jusqu'à la remise des clés.",
+      "includes": "Ce qui est compris",
+      "details": [
+        [
+          "Étude du terrain et de ses contraintes",
+          "Lecture de votre programme et de votre budget",
+          "Un avis franc sur ce qui est réaliste",
+          "Des architectes proposés si vous n'en avez pas"
+        ],
+        [
+          "Dossier de choix techniques, lot par lot",
+          "Estimation en fourchette à partir de vos choix",
+          "Étude détaillée puis devis signé",
+          "Planning fixé étape par étape"
+        ],
+        [
+          "Visites régulières du chantier",
+          "Contrôle des travaux à chaque étape",
+          "Rapport de visite avec photos et points à corriger",
+          "Paiement libéré après chaque étape contrôlée"
+        ]
+      ],
+      "ids": [
+        "conseil",
+        "preparation",
+        "suivi"
+      ],
+      "typesTitle": "Les projets que nous accompagnons",
+      "types": [
+        {
+          "name": "Villa",
+          "text": "La maison familiale, du terrain nu à la remise des clés."
+        },
+        {
+          "name": "Immeuble",
+          "text": "Petits immeubles de rapport ou familiaux, niveau par niveau."
+        },
+        {
+          "name": "Riad",
+          "text": "Construction ou reprise d'un riad, dans le respect de son architecture."
+        },
+        {
+          "name": "Rénovation",
+          "text": "Remise à neuf d'un bien existant, lot par lot."
+        }
+      ],
+      "profilesTitle": "Pour qui ?",
+      "profiles": [
+        {
+          "name": "Résidents au Maroc",
+          "text": "Vous êtes sur place mais vous n'avez pas le temps de suivre le chantier chaque jour."
+        },
+        {
+          "name": "Marocains du monde",
+          "text": "Vous construisez au pays depuis l'étranger et vous voulez voir chaque étape."
+        },
+        {
+          "name": "Étrangers",
+          "text": "Vous avez acquis un bien au Maroc et vous cherchez un interlocuteur clair."
+        }
+      ],
+      "lotsTitle": "Les lots du dossier de choix",
+      "lotsText": "Pour chaque lot, vous choisissez vos options. Vous recevez d'abord une fourchette, puis le devis détaillé.",
+      "lots": [
+        "Gros œuvre",
+        "Toiture",
+        "Façades",
+        "Plomberie",
+        "Électricité",
+        "Climatisation",
+        "Sols",
+        "Cuisine",
+        "Menuiseries",
+        "Peinture",
+        "Piscine",
+        "Jardin"
+      ],
+      "chapters": [
+        {
+          "when": "Avant d'acheter des matériaux ou de signer avec une entreprise",
+          "text": "Un terrain cache souvent des contraintes qu'on découvre trop tard : accès, pente, règles d'urbanisme, réseaux. Nous allons sur place, nous lisons votre programme et votre budget, et nous vous disons franchement ce qui tient et ce qui ne tient pas. Si vous n'avez pas encore d'architecte, nous vous en présentons.",
+          "get": "Un avis écrit sur la faisabilité de votre projet."
+        },
+        {
+          "when": "Une fois les plans prêts, avant le premier coup de pioche",
+          "text": "Nous transformons vos plans en décisions concrètes. Lot par lot, vous choisissez vos options dans le dossier de choix ; nous calculons une fourchette de prix, puis, après votre accord, une étude détaillée et un devis que vous signez. Le planning est fixé étape par étape.",
+          "get": "Un devis détaillé par lot et un planning signé."
+        },
+        {
+          "when": "Du terrassement à la remise des clés",
+          "text": "Nous sommes vos yeux sur le chantier. À chaque visite, nous contrôlons ce qui a été fait, nous photographions, nous notons ce qui doit être corrigé et nous le suivons jusqu'à ce que ce soit réglé. Une étape n'est payée qu'une fois contrôlée.",
+          "get": "Un rapport après chaque visite, dans votre espace client."
+        }
+      ],
+      "whenLabel": "Quand",
+      "getLabel": "Vous recevez",
+      "jump": "Aller à"
+    },
+    "methode": {
+      "meta": {
+        "title": "La méthode",
+        "description": "Du dossier de choix au devis, puis neuf étapes de chantier contrôlées et photographiées, payées étape par étape."
+      },
+      "title": "La méthode",
+      "text": "Du premier trait à la remise des clés : tout est écrit avant le chantier, puis chaque étape est contrôlée et photographiée avant de passer à la suivante.",
+      "beforeTitle": "Avant le chantier : du choix au devis",
+      "before": [
+        {
+          "name": "Dossier de choix",
+          "text": "Vous cochez vos options pour chaque lot, sans engagement."
+        },
+        {
+          "name": "Estimation",
+          "text": "Vous recevez une fourchette de budget calculée à partir de vos choix et de la surface."
+        },
+        {
+          "name": "Accord de principe",
+          "text": "Si la fourchette vous convient, nous lançons l'étude détaillée."
+        },
+        {
+          "name": "Devis détaillé",
+          "text": "Le devis final, lot par lot, est signé par vous et par le coordinateur."
+        }
+      ],
+      "beforeNote": "L'estimation est une fourchette de budget indicative, pas un prix ferme.",
+      "payTitle": "Payé étape par étape",
+      "payText": "Chaque paiement correspond à une étape terminée, contrôlée et photographiée. Vous ne payez jamais une étape que vous n'avez pas vue.",
+      "payPending": "Échéancier à confirmer par Amine",
+      "permitsTitle": "Autorisations et démarches",
+      "permits": [
+        {
+          "name": "Autorisation de construire",
+          "text": "Le dossier d'autorisation est complet avant le premier coup de pelle."
+        },
+        {
+          "name": "Si vous vivez à l'étranger",
+          "text": "Un mandataire de confiance peut vous représenter par procuration pour les démarches."
+        },
+        {
+          "name": "À la réception",
+          "text": "Nous vérifions avec vous la conformité du bâtiment avant la remise des clés."
+        }
+      ],
+      "permitsPending": "Démarches prises en charge : à confirmer par Amine"
+    },
+    "espace": {
+      "meta": {
+        "title": "Espace client",
+        "description": "Suivez votre chantier depuis votre téléphone : avancement, photos, rapports de visite et documents, par un lien personnel et sécurisé."
+      },
+      "title": "L'espace client",
+      "text": "Un tableau de bord privé pour chaque chantier : vous voyez ce que nous voyons sur place, le jour même.",
+      "howTitle": "Comment ça marche",
+      "how": [
+        "Après la signature du contrat, nous créons votre espace projet.",
+        "Vous recevez votre lien personnel par email ou WhatsApp.",
+        "À chaque visite, nous publions photos, rapport et avancement : vous êtes prévenu.",
+        "À la fin du chantier, vous recevez l'archive complète de votre projet."
+      ],
+      "sectionsTitle": "Ce que vous y trouvez",
+      "sections": [
+        {
+          "name": "Tableau de bord",
+          "text": "Pourcentage global, étape en cours, dernière mise à jour et prochaine visite."
+        },
+        {
+          "name": "Étapes",
+          "text": "La frise des neuf étapes : à venir, en cours, terminée, avec dates et photos de preuve."
+        },
+        {
+          "name": "Suivi visuel",
+          "text": "Les photos par date et par étape, des vidéos courtes et la comparaison avant-après."
+        },
+        {
+          "name": "Rapports",
+          "text": "Chaque visite : travaux faits, points à corriger, prochaines actions, en PDF."
+        },
+        {
+          "name": "Documents",
+          "text": "Plans, autorisations et pièces partagées, à télécharger."
+        },
+        {
+          "name": "Contact",
+          "text": "Un bouton WhatsApp et un email pour joindre l'équipe."
+        }
+      ],
+      "dataTitle": "Vos données",
+      "dataText": "Vous consultez votre espace sans rien pouvoir modifier. En fin de mission, vous recevez l'archive de votre projet, puis vos données sont supprimées définitivement.",
+      "visitTitle": "Une visite, de bout en bout",
+      "visitText": "Voici ce qui se passe entre notre passage sur le chantier et le moment où vous ouvrez votre téléphone.",
+      "visit": [
+        {
+          "time": "9 h 00",
+          "name": "Sur le chantier",
+          "text": "Contrôle des travaux de l'étape en cours, mesures et photos."
+        },
+        {
+          "time": "11 h 30",
+          "name": "Les points à corriger",
+          "text": "Chaque défaut est noté, photographié et transmis à l'entreprise."
+        },
+        {
+          "time": "17 h 00",
+          "name": "Le rapport en ligne",
+          "text": "Photos, rapport et avancement sont publiés dans votre espace."
+        },
+        {
+          "time": "17 h 01",
+          "name": "Vous êtes prévenu",
+          "text": "Un message WhatsApp ou un email vous signale la nouvelle visite."
+        }
+      ],
+      "notif": {
+        "app": "Must Construction",
+        "when": "maintenant",
+        "text": "Nouvelle visite publiée pour votre villa : 14 photos et le rapport du jour."
+      }
+    },
+    "about": {
+      "meta": {
+        "title": "À propos",
+        "description": "Must Construction, fondé par Amine : un interlocuteur sur place qui regarde, vérifie et dit les choses."
+      },
+      "title": "À propos",
+      "text": "Une entreprise marocaine de suivi de chantier, fondée par Amine, pour ceux qui veulent construire sans tout vérifier eux-mêmes.",
+      "whyTitle": "Pourquoi Must Construction",
+      "why": [
+        {
+          "name": "Un seul interlocuteur",
+          "text": "Amine suit votre projet du premier conseil à la remise des clés."
+        },
+        {
+          "name": "La transparence",
+          "text": "Tout est écrit, photographié et partagé avec vous, étape par étape."
+        },
+        {
+          "name": "Le terrain d'abord",
+          "text": "Nous n'accompagnons que les projets sur un terrain ou un bien déjà acquis."
+        }
+      ],
+      "zonesTitle": "Zones couvertes",
+      "zonesText": "Projets de construction au Maroc.",
+      "zonesPending": "Villes et régions couvertes : à fournir par Amine",
+      "status": "Textes proposés, à valider par Amine",
+      "storyTitle": "L'histoire",
+      "story": [
+        "Must Construction est née sur les chantiers. En accompagnant des proches qui construisaient au Maroc depuis l'étranger, Amine a vu les mêmes problèmes revenir : des devis flous, des étapes payées avant d'être finies, des propriétaires qui découvraient les défauts trop tard.",
+        "L'idée est simple : un seul interlocuteur, présent sur place, qui prépare tout par écrit, contrôle chaque étape et montre au client ce qui se passe réellement, photos à l'appui.",
+        "La Villa ELK à Marrakech, construite entièrement par Must Construction, est le premier projet présenté ici. D'autres suivront."
+      ],
+      "photo": "Photo d'Amine à fournir"
+    },
+    "questions": {
+      "meta": {
+        "title": "Questions fréquentes",
+        "description": "Budget, délais, paiements, construction depuis l'étranger : les réponses aux questions les plus fréquentes."
+      },
+      "title": "Questions fréquentes",
+      "text": "Les questions que l'on nous pose le plus souvent avant de lancer un projet.",
+      "groups": [
+        {
+          "name": "Budget et paiement",
+          "items": [
+            {
+              "q": "Combien va coûter mon projet ?",
+              "a": "Vous choisissez vos options lot par lot. Vous recevez d'abord une fourchette, puis un devis détaillé, avant l'ouverture du chantier.",
+              "p": "la fourchette de prix au m²"
+            },
+            {
+              "q": "L'estimation est-elle un prix ferme ?",
+              "a": "Non. L'estimation est une fourchette de budget indicative. Le prix ferme est celui du devis détaillé, signé avant l'ouverture du chantier."
+            },
+            {
+              "q": "Quand est-ce que je paie ?",
+              "a": "Chaque paiement correspond à une étape terminée, contrôlée et photographiée.",
+              "p": "la confirmation de cette règle et l'échéancier"
+            }
+          ]
+        },
+        {
+          "name": "Délais et suivi",
+          "items": [
+            {
+              "q": "Combien de temps dure le chantier ?",
+              "a": "Tout dépend de la surface et des autorisations. Le planning est fixé étape par étape, et votre espace client montre l'avancement réel.",
+              "p": "la durée habituelle d'une villa"
+            },
+            {
+              "q": "Comment suis-je informé de l'avancement ?",
+              "a": "Après chaque visite, nous publions dans votre espace client les photos, le rapport et l'avancement. Vous êtes prévenu par email ou WhatsApp."
+            }
+          ]
+        },
+        {
+          "name": "Construire depuis l'étranger",
+          "items": [
+            {
+              "q": "Je vis à l'étranger, est-ce possible ?",
+              "a": "Oui. C'est pour cela que l'espace client existe : vous suivez chaque étape depuis votre téléphone, avec les photos et les rapports de visite."
+            },
+            {
+              "q": "Dois-je venir au Maroc pendant le chantier ?",
+              "a": "Pas à chaque étape. Les démarches peuvent se faire par procuration ; votre présence est utile surtout à la signature et à la réception.",
+              "p": "la confirmation de cette réponse"
+            }
+          ]
+        },
+        {
+          "name": "Avant de commencer",
+          "items": [
+            {
+              "q": "Je n'ai pas encore de terrain.",
+              "a": "Nous accompagnons uniquement les projets sur un terrain ou un bien déjà acquis. Revenez vers nous une fois le terrain acquis."
+            },
+            {
+              "q": "Je n'ai pas encore d'architecte.",
+              "a": "Décrivez votre programme dans la demande de devis : nous vous proposerons des architectes avant de préparer le devis."
+            }
+          ]
+        }
+      ],
+      "more": "Vous ne trouvez pas votre réponse ?"
+    },
+    "devis": {
+      "meta": {
+        "title": "Demander un devis",
+        "description": "Décrivez votre projet de construction au Maroc : Must Construction vous répond avec une première analyse puis une fourchette de budget."
+      },
+      "title": "Demander un devis",
+      "text": "Quelques questions sur votre projet. Nous vous répondons avec une première analyse, puis une fourchette de budget."
+    },
+    "contact": {
+      "meta": {
+        "title": "Contact",
+        "description": "Contactez Must Construction par WhatsApp, téléphone ou email."
+      },
+      "title": "Contact",
+      "text": "Une question avant de demander un devis ? Écrivez-nous, nous vous répondons rapidement.",
+      "channels": [
+        {
+          "name": "WhatsApp",
+          "text": "Le plus simple, où que vous viviez."
+        },
+        {
+          "name": "Téléphone",
+          "text": "Pour parler directement à l'équipe."
+        },
+        {
+          "name": "Email",
+          "text": "Pour envoyer des documents ou des plans."
+        }
+      ],
+      "pending": "À fournir",
+      "zoneTitle": "Où intervenons-nous ?",
+      "zoneText": "Projets de construction au Maroc. Villes couvertes : à fournir par Amine.",
+      "quoteTitle": "Vous avez déjà un projet ?",
+      "quoteText": "Le formulaire de devis nous donne d'un coup tout ce qu'il faut pour vous répondre."
+    },
+    "legal": {
+      "meta": {
+        "title": "Mentions légales et confidentialité",
+        "description": "Éditeur du site, hébergement, données collectées, durée de conservation et vos droits."
+      },
+      "title": "Mentions légales et confidentialité",
+      "status": "Texte de travail, à faire valider avant la mise en ligne.",
+      "sections": [
+        {
+          "name": "Éditeur du site",
+          "text": "Must Construction. Raison sociale, forme juridique, adresse, ICE et RC : à fournir."
+        },
+        {
+          "name": "Hébergement",
+          "text": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis."
+        },
+        {
+          "name": "Données collectées",
+          "text": "Par le formulaire de devis : nom, email, téléphone ou WhatsApp, pays de résidence, profil, type et ville du projet, informations sur le terrain et l'architecte, plans PDF, surfaces, budget estimé et description."
+        },
+        {
+          "name": "Pourquoi nous les utilisons",
+          "text": "Uniquement pour étudier votre demande, vous répondre et, si un contrat est signé, suivre votre chantier. Elles ne sont ni vendues ni cédées."
+        },
+        {
+          "name": "Durée de conservation",
+          "text": "Une demande sans suite est supprimée après la durée fixée par Must Construction (à préciser). Les données d'un projet sont supprimées définitivement à la fin de la mission, après remise de l'archive au client."
+        },
+        {
+          "name": "Vos droits",
+          "text": "Conformément à la loi 09-08, vous pouvez accéder à vos données, les faire rectifier ou supprimer, et vous opposer à leur traitement, en écrivant à Must Construction. Vous pouvez aussi saisir la CNDP."
+        },
+        {
+          "name": "Cookies",
+          "text": "Le site n'utilise pas de cookies publicitaires ni de suivi."
+        }
+      ]
+    }
+  },
+  "form": {
+    "contactTitle": "Vous",
+    "name": "Nom complet",
+    "email": "Email",
+    "phone": "Téléphone ou WhatsApp",
+    "phoneHint": "Avec l'indicatif du pays, par exemple +33 6 12 34 56 78",
+    "country": "Pays de résidence",
+    "countryPick": "Choisir un pays",
+    "countries": [
+      "Maroc",
+      "France",
+      "Belgique",
+      "Espagne",
+      "Italie",
+      "Pays-Bas",
+      "Allemagne",
+      "Royaume-Uni",
+      "Canada",
+      "États-Unis",
+      "Émirats arabes unis",
+      "Autre pays"
+    ],
+    "profile": "Vous êtes",
+    "profiles": [
+      "Résident au Maroc",
+      "Marocain du monde",
+      "Étranger"
+    ],
+    "projectTitle": "Votre projet",
+    "type": "Type de projet",
+    "types": [
+      "Villa",
+      "Immeuble",
+      "Riad",
+      "Rénovation",
+      "Autre"
+    ],
+    "city": "Ville du projet",
+    "land": "Avez-vous déjà le terrain ou le bien ?",
+    "architect": "Avez-vous déjà consulté un architecte ?",
+    "yes": "Oui",
+    "no": "Pas encore",
+    "noLandTitle": "Revenez vers nous une fois le terrain acquis",
+    "noLandText": "Nous accompagnons uniquement les projets sur un terrain ou un bien déjà acquis. Nous serons heureux d'étudier le vôtre à ce moment-là.",
+    "plans": "Plans de l'architecte (PDF)",
+    "plansHint": "Ils nous donnent les surfaces et les détails du projet.",
+    "program": "Votre programme",
+    "programHint": "Les surfaces souhaitées, même approximatives. Nous vous proposerons des architectes avant de préparer le devis.",
+    "size": "Taille du projet",
+    "sizes": [
+      "Petit projet",
+      "Grand projet"
+    ],
+    "rooms": [
+      "Rez-de-chaussée",
+      "Étage",
+      "Sous-sol",
+      "Terrasse",
+      "Piscine"
+    ],
+    "m2": "m²",
+    "detailsTitle": "Précisions",
+    "surface": "Surface approximative (m²)",
+    "optional": "facultatif",
+    "budget": "Budget estimé",
+    "budgetPick": "Je ne sais pas encore",
+    "budgets": [
+      "Moins de 1 million MAD",
+      "1 à 2 millions MAD",
+      "2 à 4 millions MAD",
+      "Plus de 4 millions MAD"
+    ],
+    "description": "Décrivez votre projet",
+    "descriptionHint": "Le programme, vos envies, vos délais : ce qui vous semble utile.",
+    "consent": "J'accepte que Must Construction utilise ces informations pour étudier ma demande et me répondre.",
+    "consentLink": "Voir la politique de confidentialité",
+    "submit": "Envoyer ma demande",
+    "sentTitle": "Merci, votre demande est prête",
+    "sentText": "Dans la version en ligne, vous recevrez un email de confirmation et l'équipe vous contactera.",
+    "mockup": "Maquette : l'envoi sera branché avec le back-office.",
+    "asideTitle": "Après votre demande"
   }
 }

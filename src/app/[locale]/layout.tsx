@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { hasLocale } from "next-intl";
+import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import localFont from "next/font/local";
 import { notFound } from "next/navigation";
+import { SiteFooter } from "@/components/site/SiteFooter";
+import { SiteHeader } from "@/components/site/SiteHeader";
 import { dirOf, routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -41,7 +43,14 @@ export default async function LocaleLayout({ children, params }: Props) {
   setRequestLocale(locale);
   return (
     <html lang={locale} dir={dirOf(locale)} className={`${jost.variable} ${instrument.variable}`}>
-      <body>{children}</body>
+      <body>
+        {/* Fournit la langue aux composants client (liens) ; les textes restent côté serveur. */}
+        <NextIntlClientProvider messages={null}>
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+        </NextIntlClientProvider>
+      </body>
     </html>
   );
 }

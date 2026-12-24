@@ -10,7 +10,7 @@ const set = (name: string) => ({ src: `/images/${name}-2000.webp`, srcSet: `/ima
 export function Hero({ alt, children }: { alt: string; children: ReactNode }) {
   return (
     <HeroReveal className="relative overflow-hidden bg-gold">
-      <div className="wrap relative z-10 pt-10 sm:pt-14 lg:pt-[15vh]">{children}</div>
+      <div className="wrap relative z-10 pt-[calc(var(--header-h)+2.5rem)] sm:pt-[calc(var(--header-h)+3.5rem)] lg:pt-[calc(var(--header-h)+10vh)]">{children}</div>
       <div data-figure className="relative -left-[35%] mt-2 aspect-[2000/844] w-[170%] sm:-left-[25%] sm:w-[150%] lg:left-0 lg:-mt-[10vw] lg:w-full">
         {/* Images déjà en WebP et aux bonnes tailles : pas d'optimiseur. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}

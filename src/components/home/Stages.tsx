@@ -31,14 +31,22 @@ export function Stages({ label, items }: Props) {
 
   return (
     <div className="lg:grid lg:grid-cols-[1.6fr_1fr] lg:gap-16">
-      <div className="sticky top-0 z-10 -mx-5 bg-ivory px-5 py-3 lg:mx-0 lg:flex lg:h-dvh lg:items-center lg:px-0">
-        <Villa stage={stage} label={label} className="mx-auto h-[38svh] w-full lg:h-auto lg:max-h-[82dvh]" />
+      <div className="sticky top-0 z-10 -mx-5 bg-ivory px-5 py-3 lg:mx-0 lg:flex lg:h-dvh lg:flex-col lg:justify-center lg:px-0">
+        <Villa stage={stage} label={label} className="mx-auto h-[34svh] w-full lg:h-auto lg:max-h-[72dvh]" />
+        {/* Repère : où en est-on dans les neuf étapes */}
+        <div aria-hidden="true" className="mt-3 flex items-center gap-4 lg:mt-6">
+          <span className="shrink-0 font-display text-sm font-semibold tabular-nums lg:text-base">{String(stage).padStart(2, "0")} / {String(items.length).padStart(2, "0")}</span>
+          <span className="flex flex-1 gap-1">
+            {items.map((item, i) => <span key={item.name} className={`h-1.5 flex-1 transition-colors duration-500 ${i < stage ? "bg-gold" : "bg-sand"}`} />)}
+          </span>
+          <span className="hidden shrink-0 font-semibold lg:block">{items[stage - 1]?.name}</span>
+        </div>
       </div>
-      <ol ref={list} className="pb-[12vh] pt-6 lg:pb-[30vh] lg:pt-[45vh]">
+      <ol ref={list} className="pb-[10vh] pt-6 lg:pb-[22vh] lg:pt-[30vh]">
         {items.map((item, i) => {
           const on = i + 1 === stage;
           return (
-            <li key={item.name} aria-current={on ? "step" : undefined} className={`flex min-h-[34svh] flex-col justify-start border-t-2 pt-5 transition-colors duration-500 lg:min-h-[46vh] ${on ? "border-ink text-ink" : "border-sand text-stone"}`}>
+            <li key={item.name} aria-current={on ? "step" : undefined} className={`flex min-h-[34svh] flex-col justify-start border-t-2 pt-5 transition-colors duration-500 lg:min-h-[38vh] ${on ? "border-ink text-ink" : "border-sand text-stone"}`}>
               <h3 className="flex items-baseline gap-4 text-[1.75rem] leading-tight tracking-tight lg:text-4xl">
                 <span className="w-6 shrink-0 text-xl tabular-nums text-gold-deep">{i + 1}</span>
                 {item.name}

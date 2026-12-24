@@ -26,3 +26,10 @@ Photos fournies par le client (dossier `clients/villa elk/media/images/dropbox-h
 | `elk-terrasse` | terrace/HART0912-62 (1248 px seulement) |
 | `elk-facade` | exterieur/HART1004-133 (1248 px seulement) |
 | `villa-elk-*`, `villa-elk-dessin-*` (hero dessin → photo) | exterieur/HART1004-133, retouchée par IA (fournie le 24/12/2026) : façade redressée, élargie, fond détouré ; dessin à l'encre généré sur la même image, papier rendu transparent. Les deux calques sont alignés au pixel, 2000×844 |
+| `elk-piscine-2` | piscine/HART0920-70 |
+| `elk-couloir` | autres-espaces/HART0961-101 |
+| `elk-sport` | salle-de-sport/HART0977-114 |
+| `elk-chambre-master` | chambre-master/HART0876-32 |
+| `elk-chambre` | chambre-2/HART0841-1 |
+| `elk-bureau` | bureau-chambre-master/eBeGZ |
+| `elk-salle-de-bain` | sb-invite/HART0966-105 |
